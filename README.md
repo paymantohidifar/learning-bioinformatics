@@ -6,6 +6,9 @@ This parent repository serves as a unified, organized entry point to my computat
 
 ## Workspace Architecture & Submodules
 
+* **[Containerized De Novo Protein Binder Design Pipeline](https://github.com/paymantohidifar/protein-binder-design-pipeline.git)**
+*An end-to-end, cloud-native computational platform for designing protein binders from scratch.*
+
 * **[Lung Cancer Bulk RNA-Seq Data Analysis Pipeline](https://github.com/paymantohidifar/lung-cancer-bulk-rnaseq-analysis.git)**
 *An end-to-end computational biology workflow for analyzing bulk RNA-sequencing data from the Cancer Cell Line Encyclopedia (CCLE).*
 
